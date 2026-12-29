@@ -1,0 +1,10 @@
+name: Am o idee
+description: Ceva ce ai vrea să știe bara
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idee
+    attributes:
+      label: Ce ai vrea să poți face
+    validations:
+      required: true

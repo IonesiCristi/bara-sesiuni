@@ -1,0 +1,27 @@
+name: Ceva nu merge
+description: Spune ce ai făcut și ce s-a întâmplat
+labels: [bug]
+body:
+  - type: textarea
+    id: ce
+    attributes:
+      label: Ce ai făcut și ce s-a întâmplat
+      placeholder: Am tras un tab la dreapta, jumătatea s-a deschis, apoi…
+    validations:
+      required: true
+  - type: input
+    id: versiuni
+    attributes:
+      label: Versiunea de macOS și de aplicație Claude
+      placeholder: macOS 26.1, Claude 20.3155.2
+    validations:
+      required: true
+  - type: textarea
+    id: jurnal
+    attributes:
+      label: Ultimele rânduri din jurnalul barei
+      description: "Din ~/Library/Application Support/bara-sesiuni/bar.log. Are id-uri de sesiuni, fără titluri sau conversații. Uită-te peste el înainte să-l lipești."
+      render: text
+  - type: markdown
+    attributes:
+      value: Dacă pui o captură de ecran, ascunde titlurile sesiunilor și tot ce e privat.

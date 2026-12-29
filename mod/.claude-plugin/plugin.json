@@ -1,0 +1,9 @@
+{
+  "name": "bara-sesiuni",
+  "version": "1.0.0",
+  "description": "Ajutorul aplicației Bara Sesiuni: deschide alăturat sesiunea pe care o tragi din bară. Nu desenează nimic.",
+  "author": {
+    "name": "Cristian Ionesi"
+  },
+  "license": "MIT"
+}
